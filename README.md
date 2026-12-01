@@ -13,7 +13,7 @@
   <a href="https://github.com/Cynx21309/RobloxAccountManagerPlus/releases"><img src="https://img.shields.io/github/downloads/Cynx21309/RobloxAccountManagerPlus/total?style=for-the-badge&logo=github&label=Downloads&color=f39c12" alt="Total downloads"></a>
 </p>
 
-[🆕 What's New](#-whats-new-in-42) • [🖼️ Screenshots](#-screenshots) • [✨ Features](#features) • [📊 Comparison](#-ram-vs-the-original-vs-other-basic-managers) • [🚀 Getting Started](#-getting-started) • [🔒 Security](#-security-and-privacy) • [❓ FAQ](#-faq)
+[🆕 What's New](#-whats-new-in-42) • [🖼️ Screenshots](#-screenshots) • [✨ Features](#-features) • [📊 Comparison](#-ram-vs-the-original-vs-other-basic-managers) • [🚀 Getting Started](#-getting-started) • [🔒 Security](#-security-and-privacy) • [❓ FAQ](#-faq)
 
 </div>
 
@@ -32,7 +32,7 @@ this README is here so anyone can see what the app actually does.
 - 🥚 **Egg Hatch Calculator rebuilt** — egg goals, totals for 1 hour to 7 days, duplicate accounts, hatch speed mode, and no more freezing
 - 🩺 **Account Health** — ban reasons and details, a live ban countdown, Verify Emails, Fix All, and auto scans every 6/12/24 hours with Discord alerts
 - 👕 **Outfit Dresser** — Randomize an outfit from items you own (with Undo), and see free catalog items you don't have yet
-- ⚡ **Way less CPU**, a current Chrome login browser (fixes "Aw, Snap!"), and Open Browser lands signed in
+- ⚡ **Way less CPU**, a current Chromium login browser (fixes "Aw, Snap!"), and Open Browser lands signed in
 - 🧭 **Tidier windows** — Settings, Quality of Life and Diagnostics split into clearer tabs, a new Theme Editor and FPS Changer, and a gold crown for your Main
 - 🛠️ **Fixes** — cookie refresh, Roblox auto-update, Auto Reconnect rejoining other clients, account search, and lots more
 
@@ -40,106 +40,111 @@ Full details are on the [Releases page](../../releases).
 
 ## 🖼️ Screenshots
 
-Every window, tab, and menu in the app, grouped into six parts:
+Every window, tab, and menu in the app, grouped into nine parts:
 
 <div align="center">
-<img src="docs/screenshots/collage-part1-accounts.png" alt="RAM+ screenshots: Accounts & Launching" width="100%">
+<img src="docs/screenshots/collage-part1-accounts.png" alt="RAM+ screenshots: Accounts & Launching (main window, right-click menu, Account Info, Account Utilities, Private servers, Recent Games)" width="100%">
 <br><br>
 <img src="docs/screenshots/collage-part2-automation.png" alt="RAM+ screenshots: Automation (Anti-AFK, Macro, Auto Clicker)" width="100%">
 <br><br>
-<img src="docs/screenshots/collage-part3-omb-theming.png" alt="RAM+ screenshots: OpenMultiBoxing+ & Theming" width="100%">
+<img src="docs/screenshots/collage-part3-omb-theming.png" alt="RAM+ screenshots: OpenMultiBoxing+, Presets & Proxies" width="100%">
 <br><br>
-<img src="docs/screenshots/collage-part4-qol-fps-outfits.png" alt="RAM+ screenshots: Quality of Life, FPS/FastFlags & Outfit Dresser" width="100%">
+<img src="docs/screenshots/collage-part4-qol-fps-outfits.png" alt="RAM+ screenshots: Quality of Life & Diagnostics" width="100%">
+<br><br>
+<img src="docs/screenshots/collage-part7-settings.png" alt="RAM+ screenshots: Settings (every tab)" width="100%">
+<br><br>
+<img src="docs/screenshots/collage-part8-discover-utilities.png" alt="RAM+ screenshots: Discover, Utilities (Servers, Universe, Outfit Dresser) & Theme Editor" width="100%">
+<br><br>
+<img src="docs/screenshots/collage-part9-fps-notes.png" alt="RAM+ screenshots: FPS Changer (FPS, FastFlags, Advanced), Notes & Donate" width="100%">
 <br><br>
 <img src="docs/screenshots/collage-part5-remote-dashboard.png" alt="RAM+ screenshots: Remote Dashboard" width="100%">
 <br><br>
-<img src="docs/screenshots/collage-part6-live-view.png" alt="RAM+ screenshots: Live View (workspace tab on top, Egg Hatch Calculator below)" width="100%">
+<img src="docs/screenshots/collage-part6-live-view.png" alt="RAM+ screenshots: Live View (workspace on top, Egg Hatch Calculator below)" width="100%">
 </div>
 
 ## ✨ Features
 
 **Accounts**
-- ➕ Add, group, launch, and manage any number of Roblox accounts from one list
-- 📊 Live Memory/CPU usage and an online-in-game status dot per running account
-- ⌨️ Ctrl+K search box to filter the account list instantly
-- ✏️ Per-account description and display name editing, plus **Set Nickname** and **Hide Usernames** (Alt 1, Alt 2...)
-- 📌 **Pin to top**, **Main account**, group reorder / lock / multi-select, Ctrl+A to select everything and Shift+click to select a range
-- 🌐 **Proxies** (sidebar) — paste HTTP proxies, test them, and spread accounts over them (e.g. 3 per proxy); RAM+'s own requests for each account use its proxy, launching still uses your real connection
-- ⏱️ Uptime shown as `Xd Xh Xm Xs` once an account's been running 24h+
-- 🤖 **Account Generator** (Add Account -> Account Generator) — fills in Roblox's sign-up page and presses Sign Up
-  while **you solve each CAPTCHA by hand**; the account is then saved to RAM+ with its password
-- 🎛️ Drag accounts into **Account Control** to manage them from a separate panel, grouped like the main list
-- ℹ️ Right-click ▸ **Account Info** — a live snapshot of Robux, friends/followers/following, join date and
-  account age, plus email and 2FA status, next to when the account was added to RAM+
-- 🧰 The login browser fixes itself — if it's ever damaged, RAM+ re-downloads it with a progress bar and stays open
+- ➕ Add, group, launch, and manage any number of Roblox accounts from one list, with groups in any order you like (drag them, lock them, collapse them)
+- 📊 Live Memory, CPU and uptime for every running account, plus an online dot
+- ⌨️ **Ctrl+K** search, **Ctrl+A** select all, **Shift+click** ranges, **Ctrl+click**, and drag-to-select across groups
+- 🖱️ Right-click actions work on every selected account in every group: Copy (cookie, username, password, user:pass, profile, user ID), Pin to top, Nickname, Kill Instance, Remove and more
+- 👑 **Main accounts** — a gold crown and MAIN badge, kept at full speed by the performance features, and bulk actions ask before touching them
+- 🏷️ **Nicknames** and **Hide Usernames** (shows Alt 1, Alt 2... for streaming)
+- 🔑 **Sign in again** — changed the password or got signed out? Right-click the account, log in, and RAM+ saves the new login for that same account (it keeps its group, nickname and settings)
+- ℹ️ **Account Info** — Robux, friends, followers, following, join date, account age, email and 2-step status
+- 🤝 **Make friends** — friends 2 to 20 selected accounts with each other in one go
+- 🖥️ **Virtual desktops** — each account can open on its own Windows virtual desktop
+- 🌐 **Proxies** — paste HTTP proxies, test them, and spread your accounts over them (e.g. 3 per proxy)
+- 🧰 The login browser (Chromium) downloads with a progress bar and repairs itself if it breaks
 
 **Launching**
-- 🎮 Launch into a Place ID, a specific server (job ID), or a private server/share link
-- ✅ Tick several accounts to launch them one after another
-- 💾 Saved game/server presets so you don't have to re-paste the same link every time
-- 🌐 Server browser with ping, free slots, server FPS and a Join button on every server, plus a **Best ping + emptiest** sort
-- 🪟 **Restore Window Position** — puts each account's window back exactly where it was last time
-- 🔁 Joins retry on their own if Roblox doesn't answer, and a real connection problem is reported as one
-  (with the actual network error) instead of "re-add the account"
+- 🎮 Launch into a Place ID, a specific server (job ID), or a private server / share link, or drag a game link onto the window
+- 📚 **Presets** — save accounts with their games, servers, window spots and settings, then start them all again with one click (or at Windows startup)
+- 🕘 Recent games, saved game presets, **Small Server** and **Lowest Ping Server**
+- 🌐 Server browser with ping, free slots and server FPS, a **Best ping + emptiest** sort, friends' servers, private servers and every place in a game's universe
+- ⏱️ Launch delay, give-up limits, and an option to wait for CPU/RAM to settle before the next account
+- 🔁 Fixes Roblox's **"Error Code: 403"** on launch by itself, retries when Roblox doesn't answer, and closes leftover hidden Roblox or old RAM+ copies that make launches crash
+- 🪟 **Restore Window Position** — each account's window comes back where it was
 
-**Anti-AFK**
-- 💤 Its own sidebar section, reliable across every open window, with automatic retries
-- 🔌 Auto Reconnect — clicks through Roblox's own disconnect dialog if a client gets kicked
-- 📈 **Anti-AFK Statistics** window — a card layout with total AFK time, longest session, actions performed,
-  auto-reconnects, last action/cycle, and a live "next cycle" countdown
-- ⚡ Quick on/off toggles for Anti-AFK and Auto-Reconnect right on the main screen, with the current
-  action/interval and a live "next cycle" countdown shown right there — no separate window needed
+**Staying online**
+- 💤 **Anti-AFK** — Jump, Walk or Zoom on a timer, across every window (minimized ones too)
+- 🎬 **Macro on chosen accounts** — those accounts play your own recorded macro on each Anti-AFK nudge, the rest keep the normal action
+- 🔌 **Auto Reconnect** — clicks Roblox's Reconnect button after a disconnect (and leaves "logged in elsewhere" alone)
+- ♻️ **Auto Relaunch** in Account Control, plus **Recovery**: restart frozen clients and clients over a memory limit
+- 📈 **Anti-AFK Statistics** — total AFK time, longest session, actions, reconnects, next cycle
+- ⚡ Quick toggles for Anti-AFK, Auto Reconnect and the Auto Clicker hotkey right on the main screen
+
+**Macro & Auto Clicker**
+- 🔴 Record your mouse and keyboard on one account, then play it back on the accounts you pick, with speed, loop count and "same spot in each window"
+- 🖱️ An Auto Clicker that cycles through saved positions, with its own hotkey
 
 **Live View**
-- 🖥️ A live, real-time preview tile for every running account's window in one place — click a tile to focus that window
-- 🧹 **Minimize All** / **Bring Roblox to Front** buttons for every open account at once, alongside Reconnect/Remove previews
-- 🧩 **Arrange Windows** button next to Streamer Mode — snaps every window into its OpenMultiBoxing+ slot
-- 🥚 **Egg Hatch Calculator** tab — combined eggs/min, /hour, /day across every account currently in that game
-
-**Macro Playback & Auto Clicker**
-- 🔴 Record your own mouse and keyboard input on one account, then play it back across every other
-  running account using real input injection — not a screen-position guess
-- 🖱️ A GS Auto Clicker-style repeater that cycles through a whole list of saved positions
-- 🔑 A quick Enabled/Disabled toggle for the Auto Clicker's hotkey, right on the main screen
-
-**Quality of Life**
-- 👻 Ghost process cleanup, memory trimming, installer popup prevention
-- 🪟 Window shrink/resize tools, auto-mute audio, force low graphics, window position restore
-- 🧹 Auto-clean old logs, remove outdated Roblox versions, clean crash dumps
-- 🎙️ Discord Rich Presence while the app is open
-- 🎚️ Global FPS cap or a per-account override (one-click presets: 10 / 15 / 20 / 30 / 60 / 120 / 240, or -1
-  for Unlimited), plus a FastFlags editor and an Advanced Settings tab with click-to-edit lists — all written
-  straight into Roblox's own files, only when you save them
-- 📺 Optional RAM/CPU/Time overlay on each Roblox window
-- 📊 A live System Resources card for the whole app, right in the sidebar
-- 🧮 **Stagger CPU cores** (like Process Lasso) and a **Max Accounts Estimate** for your PC
-
-**Diagnostics**
-- 🩺 **Account Health** scan, **Crash Reasons** in plain English, a **Logs** viewer with a privacy-safe Copy Report, and one-click **Repair** tools
+- 🖥️ A live picture of every running Roblox window, with RAM, CPU and uptime on each card; drag cards to reorder
+- 🧹 Arrange Windows, Minimize All, Bring Roblox to Front, and Streamer mode
+- 🥚 **Egg Hatch Calculator** — eggs per minute, hour and day across your accounts, totals up to 7 days, and an egg goal timer
 
 **OpenMultiBoxing+**
-- 🧩 Built-in multiboxing — each account gets a fixed slot and its window snaps there the instant it launches
-- 🔢 Auto grid layout, up to 49 slots; click a monitor on the built-in map to arrange windows there
-- 🔀 Drag slots to swap accounts, or type a slot number to insert one — **Exclude** drops an account from
-  the rotation without deleting it (handy for keeping your main out while alts still arrange)
-- 🪄 Its own window, independent of the main one
+- 🧩 Fixed slots (up to 49) so every account's window snaps into its own spot, on any monitor you click on the map
+- 🪟 Borderless windows, an arrange hotkey (Ctrl+Shift+C), fullscreen mode, every monitor at once, under the taskbar, and a layout per virtual desktop
+- 🚫 **Exclude** keeps an account out of the layout without removing it
 
-**Theming**
-- 🎨 Full Theme Editor — colors, borders, and backgrounds for every part of the UI, plus 5 ready-made presets
-- 🖼️ Custom background image, **Match Colors** auto-recolor from it, animated RGB border
-- 🌌 Animated galaxy loading screen — warp-speed stars, a futuristic ringed planet and a live status line
-- ✨ Smooth animations — sidebar buttons ripple when clicked, and their windows fade and glide in
+**Performance & Quality of Life**
+- 🚀 **Performance profiles** — Max alts, Balanced or Roblox defaults: FPS cap, lowest graphics, memory trimming, a shared CPU budget for background clients, efficiency mode and more in one click
+- 🧮 **Stagger CPU cores** (like Process Lasso), **Max Accounts Estimate**, and a system memory cleaner for the whole PC
+- 🎨 Visuals & audio — lowest render quality, no grass, plain sky, pause lighting, mute every account
+- 👻 Ghost process cleanup and auto memory trim on a timer, installer popup prevention, and cleanup of old Roblox logs, versions and crash dumps
+- 🪟 Shrink Roblox windows below their normal minimum, and show each account's name in its Roblox window title
+- 🎚️ **FPS Changer** — one-click caps (10 to 240, or unlimited) for everyone or only selected accounts, a **FastFlags** editor and an **Advanced** Roblox settings list, written only when you save
+- 🔄 Roblox client card — see when Roblox has an update, reinstall it, or let RAM+ update it automatically
 
-**Utilities**
-- 🧭 **Discover** — browse and launch Roblox games right inside RAM+, with favorites
-- 🔎 Utilities (Servers and Universe pages), Private Server Manager, Account Control, Account Utilities
-- 👕 **Outfit Dresser** — browse an account's inventory by category, wear or take off items, share an outfit
-  via code, or clone it to other accounts
+**Notes**
+- 📝 A notepad with tabs (drag to reorder), search, history, PIN lock, split view, spell check, color themes, code blocks and a Trade list template
+- 💾 **Ctrl+S** saves a note as a .txt anywhere on your PC, just like Windows Notepad, and you can drop .txt files in
 
-**Remote Dashboard**
-- 📱 A password-protected website built into RAM+: live account tiles, stat cards and a history chart,
-  launch/close per account or for everything, and a shareable link that works from any network
-  through a free Cloudflare tunnel — no port forwarding
+**Diagnostics**
+- 🩺 **Account Health** — finds banned, warned, locked and signed-out accounts, with ban reasons, a ban countdown, Fix All, Verify Emails and scheduled scans
+- 💥 **Crash Reasons** in plain English, a **Roblox Status** page, and a **Logs** viewer whose Copy Report removes cookies, passwords and names
+- 🛠️ **Repair** — re-download or clean the login browser, clear Roblox's cache, delete old Live View data, add RAM+ to Windows Defender's exclusions, and clean up Roblox screenshots
+
+**Discover & Utilities**
+- 🧭 **Discover** — browse and search Roblox games by category or genre, keep favorites and recently played, and press Play to launch the selected account
+- 👕 **Outfit Dresser** — browse an account's inventory, wear or take off items, Randomize (with Undo), see free items, share an outfit as a code, or clone it to other accounts
+- 🔧 **Account Utilities** — change password, email or display name, sign out of all other sessions, add friend, block, set who can follow, and unlock a PIN
+
+**Look & feel**
+- 🎨 **Theme Editor** with 16 presets, per-element colors, a background image, **Match Colors** from that image, and an RGB border
+- 🌌 An animated galaxy loading screen, and smooth window animations (lighter automatically when lots of Roblox windows are open)
+
+**Alerts & remote control**
+- 🔔 **Discord alerts** through your own webhook — launches, crashes, frozen clients, rejoins, memory restarts, failed launches, batch results, status summaries and health scans, with an optional ping
+- 🎙️ **Discord Rich Presence** while RAM+ is open
+- 📱 **Remote Dashboard** — a password-protected page you can open from your phone: live account tiles, Live View pictures, a history chart, presets, launch and close, Auto Relaunch, through an encrypted Cloudflare tunnel (no port forwarding)
+- 🔌 A local API for your own scripts, with each permission switchable in Settings
+
+**Settings & updates**
+- ⚙️ Settings split into General, Launching, Display, Discord, Recovery, Roblox & Updates, Developer and Remote Access, with a built-in FAQ
+- ⬆️ Built-in updater that asks first, before anything is downloaded
 
 ## 📊 RAM+ vs. the Original vs. Other Basic Managers
 
@@ -162,66 +167,80 @@ just what's different here.
 | Bulk import via username:password | ![Yes][yes] | ![Yes][yes] | ![No][no] |
 | Drag-to-sort accounts | ![Yes][yes] | ![Yes][yes] | ![No][no] |
 | Account grouping | ![Yes][yes] | ![Yes][yes] | ![No][no] |
-| **Custom group ordering** (type any name) | ![Yes][yes] | ![No][no] — needs `1Main`, `007 Bank`-style prefixes | ![No][no] |
-| **Live Memory/CPU per account** | ![Yes][yes] | ![No][no] | ![No][no] |
-| **Online-in-game status dot** | ![Yes][yes] | ![No][no] | ![No][no] |
-| **Ctrl+K account search** | ![Yes][yes] | ![No][no] | ![No][no] |
-| **Per-account window position/size restore** | ![Yes][yes] | ![No][no] | ![No][no] |
-| **Account Info panel** — Robux, friends/followers/following, join date, email/2FA status in one view | ![Yes][yes] | ![No][no] | ![No][no] |
-| **Built-in multiboxing grid (OpenMultiBoxing+)** | ![Yes][yes] | ![No][no] | ![No][no] — usually needs a separate third-party tool |
-| **Live View** — real live video preview of every running account's window in one place | ![Yes][yes] | ![No][no] | ![No][no] |
-| **Egg Hatch Calculator** — combined eggs/min, /hour, /day across multiple accounts | ![Yes][yes] | ![No][no] | ![No][no] |
-| **Macro Playback** — record & replay real input across accounts | ![Yes][yes] | ![No][no] | ![No][no] |
-| **Auto Clicker** — repeating clicker, cycles through saved positions | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Custom group ordering** (type any name, drag groups) | ![Yes][yes] | ![No][no] — needs `1Main`, `007 Bank`-style prefixes | ![No][no] |
+| **Live Memory/CPU/uptime per account** and an online dot | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Ctrl+K search**, Shift+click ranges and drag-select across groups | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Main accounts**, Pin to top, nicknames and Hide Usernames | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Sign in again** — refresh a signed-out account's login in place | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Account Info panel** — Robux, friends, join date, email/2FA in one view | ![Yes][yes] | ![No][no] | ![No][no] |
 | Launch into a Place ID / server / VIP link | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 | Saved game/server presets | ![Yes][yes] | ![Yes][yes] | ![No][no] |
+| **Presets** — save accounts + games + servers + window spots, run with one click or at startup | ![Yes][yes] | ![No][no] | ![No][no] |
 | Server browser with player counts | ![Yes][yes] | ![Yes][yes] | ![No][no] |
-| **Lowest Ping Server** — one-click preset | ![Yes][yes] | ![No][no] — manual, sort the server list yourself | ![No][no] |
+| **Lowest Ping Server** and Best ping + emptiest sort | ![Yes][yes] | ![No][no] — manual, sort the server list yourself | ![No][no] |
 | Shuffle JobId | ![Yes][yes] | ![Yes][yes] | ![No][no] |
+| **Auto-recovers Roblox's "Error Code: 403"** on launch | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Per-account window position/size restore** | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Built-in multiboxing grid (OpenMultiBoxing+)** | ![Yes][yes] | ![No][no] | ![No][no] — usually needs a separate third-party tool |
+| **Live View** — live picture of every running account's window | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Egg Hatch Calculator** | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Anti-AFK** (keeps a session alive while idle) | ![Yes][yes] | ![No][no] — not in their feature list | ![No][no] |
-| Reconnect/relaunch after getting kicked | ![Yes][yes] — clicks through the rejoin dialog directly | ![Yes][yes] — "Auto Relaunch," closes and reopens the whole client instead | ![No][no] |
-| **Anti-AFK Statistics window** | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Anti-AFK plays your own macro** on chosen accounts | ![Yes][yes] | ![No][no] | ![No][no] |
+| Reconnect/relaunch after getting kicked | ![Yes][yes] — clicks Reconnect directly, or relaunches | ![Yes][yes] — "Auto Relaunch," closes and reopens the whole client | ![No][no] |
+| **Restart frozen clients / clients over a memory limit** | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Macro Playback** and **Auto Clicker** | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Performance profiles**, CPU limiter, core staggering and memory trimming | ![Yes][yes] | ![No][no] | ![No][no] |
 | FPS unlock | ![Yes][yes] | ![No][no] — documented, but doesn't actually work | ![No][no] |
-| **Per-account FPS override** | ![Yes][yes] | ![No][no] — global only | ![No][no] |
-| **FastFlags editor** — add/edit FastFlags, applied on demand (never silently in the background) | ![Yes][yes] | ![No][no] | ![No][no] |
-| **Discord Rich Presence** | ![Yes][yes] | ![No][no] | ![No][no] |
-| Local HTTP API | ![Yes][yes] | ![Yes][yes] | ![No][no] |
-| **Per-account RAM/CPU/time overlay** | ![Yes][yes] | ![No][no] | ![No][no] |
-| **System Resources sidebar card** — live CPU/RAM for the whole app | ![Yes][yes] | ![No][no] | ![No][no] |
-| **Ghost process cleanup / memory trimming** | ![Yes][yes] | ![No][no] | ![No][no] |
-| Theme editor | ![Yes][yes] | ![Yes][yes]  | ![No][no] |
-| **Auto-recolor from a background image** | ![Yes][yes] | ![No][no] | ![No][no] |
-| **Animated RGB window border** | ![Yes][yes] | ![No][no] | ![No][no] |
-| **Auto-recovers Roblox's "Error Code: 403"** sign-in error on launch | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Per-account FPS cap** | ![Yes][yes] | ![No][no] — global only | ![No][no] |
+| **FastFlags editor** — applied only when you save | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Account Health** — ban, warning, lock and sign-out checks with ban reasons | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Crash Reasons**, **Roblox Status** and a Logs viewer | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Notes** — tabbed notepad with PIN lock, history and .txt saving | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Discover** — browse and launch games inside the app | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Outfit Dresser** — inventory, randomize, clone outfits to other accounts | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Per-account proxies** — paste a list, test it, N accounts per proxy | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Discord alerts** (webhook) and **Discord Rich Presence** | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Remote Dashboard** — control RAM+ from your phone | ![Yes][yes] | ![No][no] | ![No][no] |
+| Local HTTP API | ![Yes][yes] | ![Yes][yes] | ![No][no] |
+| Theme editor | ![Yes][yes] | ![Yes][yes] | ![No][no] |
+| **16 theme presets, Match Colors from a background image, RGB border** | ![Yes][yes] | ![No][no] | ![No][no] |
 
 </div>
 
 ## 🚀 Getting Started
 
 1️⃣ Download the latest `.zip` from the [Releases page](https://github.com/Cynx21309/RobloxAccountManagerPlus/releases) and extract it.
-2️⃣ Run it and choose **Add account**.
+2️⃣ Run it and choose how your saved accounts are locked: a password, or this Windows account only.
+3️⃣ Press **Add Account**.
 
 ### Adding an account
 
-- 🔹 **Browser** (recommended) opens Roblox's own login page in a real, separate browser window. Sign in
-  as usual — captchas and 2-step verification just work, and your password never passes through the app.
-- 🔹 **Password** signs in through Roblox's login service directly (user:pass, one per line for bulk adds).
-  Quick, but if Roblox throws a captcha at it you'll need Browser instead.
-- 🔹 **Cookie** takes a `.ROBLOSECURITY` value you already have — paste one per line to bulk-import.
+- 🔹 **Add Account** (recommended) opens Roblox's own login page in a separate Chromium window. Sign in
+  as usual — captchas and 2-step verification just work, and your password never passes through RAM+.
+  The first time, RAM+ downloads that browser (about 370 MB) and shows the progress.
+- 🔹 **Bulk Import (User:Pass)** fills in the login page for each account, one per line.
+- 🔹 **Import .ROBLOSECURITY Cookie** takes cookies you already have, one per line.
+- 🔹 **Sign in again** (right-click an account) logs a signed-out account back in and keeps it where it is.
 
 ### Launching
 
-Select an account, paste a **Place ID or game link**, and press **Launch**. Add a server ID or a
-private server link to join a specific server.
+Select one or more accounts, paste a **Place ID or game link**, and press **Join Server**. Add a job ID or a
+private server link to join a specific server, or save it all as a **Preset** to start again with one click.
 
 ## 🔒 Security and Privacy
 
-Session cookies are the keys to your accounts, so the app treats them that way.
+Session cookies are the keys to your accounts, so RAM+ treats them that way.
 
-- 🔐 **Encrypted at rest**, password-protected on first run.
-- 🚫 **No telemetry, no external server.** The app talks to Roblox's own API, to GitHub for the app's own
-  updates, and to Discord only if a webhook is configured for release announcements.
+- 🔐 **Encrypted at rest** — locked with your own password, or with Windows so only your Windows account can open them.
+- 🧾 **Copy Report** in Diagnostics > Logs removes cookies, passwords and usernames before you share a log.
+- 🌍 **What RAM+ connects to:**
+  - Roblox's own websites and APIs, for signing in, launching and account details
+  - GitHub, to check for and download RAM+ updates
+  - Google's Chromium download page, once, to get the login browser
+  - A small counter that shows how many copies of RAM+ are open (a random ID only, no account data)
+  - Discord, only if you set up a webhook or turn on Rich Presence
+  - Cloudflare, only if you turn on the Remote Dashboard
+  - Your proxies, only if you add some
 
 ## 📝 Changelog
 
@@ -232,29 +251,49 @@ See the [Releases page](../../releases) for what changed in each version.
 <details>
 <summary><b>Where do my cookies go?</b></summary>
 
-Nowhere but your own disk, encrypted, and Roblox's official endpoints when the app checks a session
+Nowhere but your own disk, encrypted, and Roblox's official endpoints when RAM+ checks a session
 or launches a game — the same as your browser does.
 </details>
 
 <details>
 <summary><b>Can I run more than one Roblox client at once?</b></summary>
 
-Yes, that's the whole point — launch as many accounts as you want side by side.
+Yes, that's the whole point — launch as many accounts as your PC can handle side by side.
+Quality of Life > Performance has a **Max Accounts Estimate** for your PC.
+</details>
+
+<details>
+<summary><b>I changed my password and now an account doesn't work. What do I do?</b></summary>
+
+Right-click the account and choose **Sign in again**. Log in there and RAM+ saves the new login for
+that same account. It keeps its group, nickname and settings.
+</details>
+
+<details>
+<summary><b>Windows Defender flagged or deleted RAM+. Is it safe?</b></summary>
+
+Defender sometimes flags tools that launch and manage other programs. Settings > General (or
+Diagnostics > Repair) can add just the RAM+ folder to Defender's exclusions. Windows asks for permission first.
+</details>
+
+<details>
+<summary><b>Do I need a key?</b></summary>
+
+No. The download is public and free.
 </details>
 
 <details>
 <summary><b>Is there an auto-updater?</b></summary>
 
-Yes — RAM+ checks for a new version in the background while it starts up (so it never slows the launch
-down) and asks Yes/No before downloading and installing it.
+Yes — RAM+ checks for a new version when it starts and asks Yes/No before downloading and installing it.
 Nothing updates without your say-so.
 </details>
 
 <details>
 <summary><b>Does this break Roblox's Terms of Service?</b></summary>
 
-The app does what you could do by hand in a browser: sign in and launch games, through official
-endpoints. Automation features (Anti-AFK, etc.) are a grey area, so use them responsibly and at your
+RAM+ does what you could do by hand in a browser: sign in and launch games, through official
+endpoints. Automation features (Anti-AFK, macros, etc.) are a grey area, so use them responsibly and at your
 own risk.
 </details>
 
