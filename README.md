@@ -13,7 +13,7 @@
   <a href="https://github.com/Cynx21309/RobloxAccountManagerPlus/releases"><img src="https://img.shields.io/github/downloads/Cynx21309/RobloxAccountManagerPlus/total?style=for-the-badge&logo=github&label=Downloads&color=f39c12" alt="Total downloads"></a>
 </p>
 
-[🆕 What's New](#-whats-new-in-42) • [🖼️ Screenshots](#-screenshots) • [✨ Features](#-features) • [📊 Comparison](#-ram-vs-the-original-vs-other-basic-managers) • [🚀 Getting Started](#-getting-started) • [🔒 Security](#-security-and-privacy) • [❓ FAQ](#-faq)
+[🆕 What's New](#-whats-new-in-43) • [🖼️ Screenshots](#-screenshots) • [✨ Features](#-features) • [📊 Comparison](#-ram-vs-the-original-vs-other-basic-managers) • [🚀 Getting Started](#-getting-started) • [🔒 Security](#-security-and-privacy) • [❓ FAQ](#-faq)
 
 </div>
 
@@ -23,18 +23,18 @@ The download is **public**,
 It's not open source and isn't accepting outside contributions;
 this README is here so anyone can see what the app actually does.
 
-## 🆕 What's New in 4.2
+## 🆕 What's New in 4.3
 
-- 📝 **Notes tab** — a notepad with tabs, search, history, PIN lock, split view, spell check, color themes, code blocks and a Trade list template
-- 🌐 **Proxies tab** — paste your proxies, test them and spread your accounts over them (rotating proxies work too)
-- 📺 **New Live View** — RAM+ look, a stats bar with RAM, CPU and uptime on every card, full names, a new sidebar and drag-to-reorder
-- 📱 **Live View on your phone** — the Remote Dashboard shows a sharp picture of every running Roblox window, in the same order as on your PC
-- 🥚 **Egg Hatch Calculator rebuilt** — egg goals, totals for 1 hour to 7 days, duplicate accounts, hatch speed mode, and no more freezing
-- 🩺 **Account Health** — ban reasons and details, a live ban countdown, Verify Emails, Fix All, and auto scans every 6/12/24 hours with Discord alerts
-- 👕 **Outfit Dresser** — Randomize an outfit from items you own (with Undo), and see free catalog items you don't have yet
-- ⚡ **Way less CPU**, a current Chromium login browser (fixes "Aw, Snap!"), and Open Browser lands signed in
-- 🧭 **Tidier windows** — Settings, Quality of Life and Diagnostics split into clearer tabs, a new Theme Editor and FPS Changer, and a gold crown for your Main
-- 🛠️ **Fixes** — cookie refresh, Roblox auto-update, Auto Reconnect rejoining other clients, account search, and lots more
+- 🎯 **Anti-AFK on the accounts you choose** — tick accounts (sorted by your groups) and only those get nudged; leave it empty for all accounts
+- 🧩 **Captcha isn't a ban** — "moderated" join failures say "Not banned" when it's really Roblox asking for a captcha, with an Open Browser button to do it
+- 🖱️ **Right-click works on every group** — Copy, Kill, Pin, Nickname, Move to Group and the rest act on every selected account, not just one group
+- 🔑 **Sign in again** — log back in after a password change and the same account keeps its place, group and settings
+- 🎬 **Macros fixed** — no more F8 inside the macro, real keyboard keys Roblox reacts to, and a run clock
+- 💥 **Crash fixes** — Roblox no longer closes seconds after launch, and killing many accounts no longer black-screens the PC
+- 🌐 **Chromium login browser again** (current version 158), with a download window so Add Account never just greys out
+- 🔁 **Auto Reconnect** presses Reconnect more reliably, minimized windows included
+- 📝 **Notes like Notepad** — Consolas font, Ctrl+S saves a .txt, drag tabs, Save/Delete/Cancel before deleting
+- 🧹 **Tidier** — drag presets into order, a cleaner RAM+ folder, no AvatarCache folder, windows open on RAM+'s monitor, and lots of fixes
 
 Full details are on the [Releases page](../../releases).
 
@@ -89,7 +89,7 @@ Every window, tab, and menu in the app, grouped into nine parts:
 
 **Staying online**
 - 💤 **Anti-AFK** — Jump, Walk or Zoom on a timer, across every window (minimized ones too)
-- 🎬 **Macro on chosen accounts** — those accounts play your own recorded macro on each Anti-AFK nudge, the rest keep the normal action
+- 🎯 **Anti-AFK on chosen accounts** — pick which accounts Anti-AFK runs on (sorted by your groups); leave it empty for every account
 - 🔌 **Auto Reconnect** — clicks Roblox's Reconnect button after a disconnect (and leaves "logged in elsewhere" alone)
 - ♻️ **Auto Relaunch** in Account Control, plus **Recovery**: restart frozen clients and clients over a memory limit
 - 📈 **Anti-AFK Statistics** — total AFK time, longest session, actions, reconnects, next cycle
@@ -125,7 +125,7 @@ Every window, tab, and menu in the app, grouped into nine parts:
 **Diagnostics**
 - 🩺 **Account Health** — finds banned, warned, locked and signed-out accounts, with ban reasons, a ban countdown, Fix All, Verify Emails and scheduled scans
 - 💥 **Crash Reasons** in plain English, a **Roblox Status** page, and a **Logs** viewer whose Copy Report removes cookies, passwords and names
-- 🛠️ **Repair** — re-download or clean the login browser, clear Roblox's cache, delete old Live View data, add RAM+ to Windows Defender's exclusions, and clean up Roblox screenshots
+- 🛠️ **Repair** — re-download or clean the login browser, clear Roblox's cache, delete old Live View data, and clean up Roblox screenshots
 
 **Discover & Utilities**
 - 🧭 **Discover** — browse and search Roblox games by category or genre, keep favorites and recently played, and press Play to launch the selected account
@@ -185,7 +185,7 @@ just what's different here.
 | **Live View** — live picture of every running account's window | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Egg Hatch Calculator** | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Anti-AFK** (keeps a session alive while idle) | ![Yes][yes] | ![No][no] — not in their feature list | ![No][no] |
-| **Anti-AFK plays your own macro** on chosen accounts | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Anti-AFK on chosen accounts only** (pick them by group) | ![Yes][yes] | ![No][no] | ![No][no] |
 | Reconnect/relaunch after getting kicked | ![Yes][yes] — clicks Reconnect directly, or relaunches | ![Yes][yes] — "Auto Relaunch," closes and reopens the whole client | ![No][no] |
 | **Restart frozen clients / clients over a memory limit** | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Macro Playback** and **Auto Clicker** | ![Yes][yes] | ![No][no] | ![No][no] |
@@ -272,8 +272,8 @@ that same account. It keeps its group, nickname and settings.
 <details>
 <summary><b>Windows Defender flagged or deleted RAM+. Is it safe?</b></summary>
 
-Defender sometimes flags tools that launch and manage other programs. Settings > General (or
-Diagnostics > Repair) can add just the RAM+ folder to Defender's exclusions. Windows asks for permission first.
+Defender sometimes flags tools that launch and manage other programs. Settings > General
+can add just the RAM+ folder to Defender's exclusions. Windows asks for permission first.
 </details>
 
 <details>
