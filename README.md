@@ -13,7 +13,7 @@
   <a href="https://github.com/Cynx21309/RobloxAccountManagerPlus/releases"><img src="https://img.shields.io/github/downloads/Cynx21309/RobloxAccountManagerPlus/total?style=for-the-badge&logo=github&label=Downloads&color=f39c12" alt="Total downloads"></a>
 </p>
 
-[🆕 What's New](#-whats-new-in-43) • [🖼️ Screenshots](#-screenshots) • [✨ Features](#-features) • [📊 Comparison](#-ram-vs-the-original-vs-other-basic-managers) • [🚀 Getting Started](#-getting-started) • [🔒 Security](#-security-and-privacy) • [❓ FAQ](#-faq)
+[🆕 What's New](#-whats-new-in-44) • [🖼️ Screenshots](#-screenshots) • [✨ Features](#-features) • [📊 Comparison](#-ram-vs-the-original-vs-other-basic-managers) • [🚀 Getting Started](#-getting-started) • [🔒 Security](#-security-and-privacy) • [❓ FAQ](#-faq)
 
 </div>
 
@@ -23,18 +23,15 @@ The download is **public**,
 It's not open source and isn't accepting outside contributions;
 this README is here so anyone can see what the app actually does.
 
-## 🆕 What's New in 4.3
+## 🆕 What's New in 4.4
 
-- 🎯 **Anti-AFK on the accounts you choose** — tick accounts (sorted by your groups) and only those get nudged; leave it empty for all accounts
-- 🧩 **Captcha isn't a ban** — "moderated" join failures say "Not banned" when it's really Roblox asking for a captcha, with an Open Browser button to do it
-- 🖱️ **Right-click works on every group** — Copy, Kill, Pin, Nickname, Move to Group and the rest act on every selected account, not just one group
-- 🔑 **Sign in again** — log back in after a password change and the same account keeps its place, group and settings
-- 🎬 **Macros fixed** — no more F8 inside the macro, real keyboard keys Roblox reacts to, and a run clock
-- 💥 **Crash fixes** — Roblox no longer closes seconds after launch, and killing many accounts no longer black-screens the PC
-- 🌐 **Chromium login browser again** (current version 158), with a download window so Add Account never just greys out
-- 🔁 **Auto Reconnect** presses Reconnect more reliably, minimized windows included
-- 📝 **Notes like Notepad** — Consolas font, Ctrl+S saves a .txt, drag tabs, Save/Delete/Cancel before deleting
-- 🧹 **Tidier** — drag presets into order, a cleaner RAM+ folder, no AvatarCache folder, windows open on RAM+'s monitor, and lots of fixes
+- 💾 **Account backups that survive a Windows reset** — set a backup password in Settings > Recovery and RAM+ keeps 14 days of password-locked backups, with an optional copy on OneDrive or a USB stick
+- 🛟 **No more losing accounts to a Windows reset** — instead of "Key not valid for use in specified state", RAM+ explains what happened and offers to restore from your backup
+- 🪟 **See-through account list** — a 0–100 transparency slider in Edit Theme lets your background picture show through
+- 🖼️ **Smoother scrolling** — the background picture stays in place while you scroll, resize the window or the list changes
+- 🌐 **Calmer Roblox update check** — a quick internet drop is retried instead of showing an error
+- 🚀 **Startup fixes** — RAM+ tells you why it can't open (like another RAM+ running as administrator) instead of doing nothing
+- 🧹 **Tidier** — backup password boxes show dots, and new FAQ answers about your data and Windows resets
 
 Full details are on the [Releases page](../../releases).
 
@@ -92,6 +89,7 @@ Every window, tab, and menu in the app, grouped into nine parts:
 - 🎯 **Anti-AFK on chosen accounts** — pick which accounts Anti-AFK runs on (sorted by your groups); leave it empty for every account
 - 🔌 **Auto Reconnect** — clicks Roblox's Reconnect button after a disconnect (and leaves "logged in elsewhere" alone)
 - ♻️ **Auto Relaunch** in Account Control, plus **Recovery**: restart frozen clients and clients over a memory limit
+- 💾 **Account backups** — password-locked daily backups that still open after a Windows reset or on another PC, with an optional copy on OneDrive or a USB stick
 - 📈 **Anti-AFK Statistics** — total AFK time, longest session, actions, reconnects, next cycle
 - ⚡ Quick toggles for Anti-AFK, Auto Reconnect and the Auto Clicker hotkey right on the main screen
 
@@ -133,7 +131,7 @@ Every window, tab, and menu in the app, grouped into nine parts:
 - 🔧 **Account Utilities** — change password, email or display name, sign out of all other sessions, add friend, block, set who can follow, and unlock a PIN
 
 **Look & feel**
-- 🎨 **Theme Editor** with 16 presets, per-element colors, a background image, **Match Colors** from that image, and an RGB border
+- 🎨 **Theme Editor** with 16 presets, per-element colors, a background image, **Match Colors** from that image, a see-through account list, and an RGB border
 - 🌌 An animated galaxy loading screen, and smooth window animations (lighter automatically when lots of Roblox windows are open)
 
 **Alerts & remote control**
@@ -203,7 +201,8 @@ just what's different here.
 | **Remote Dashboard** — control RAM+ from your phone | ![Yes][yes] | ![No][no] | ![No][no] |
 | Local HTTP API | ![Yes][yes] | ![Yes][yes] | ![No][no] |
 | Theme editor | ![Yes][yes] | ![Yes][yes] | ![No][no] |
-| **16 theme presets, Match Colors from a background image, RGB border** | ![Yes][yes] | ![No][no] | ![No][no] |
+| **16 theme presets, Match Colors from a background image, see-through account list, RGB border** | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Account backups that survive a Windows reset** | ![Yes][yes] | ![No][no] | ![No][no] |
 
 </div>
 
@@ -232,6 +231,7 @@ private server link to join a specific server, or save it all as a **Preset** to
 Session cookies are the keys to your accounts, so RAM+ treats them that way.
 
 - 🔐 **Encrypted at rest** — locked with your own password, or with Windows so only your Windows account can open them.
+- 💾 **Backups locked with a password of yours** — they open after a Windows reset or on another PC, but only with that password.
 - 🧾 **Copy Report** in Diagnostics > Logs removes cookies, passwords and usernames before you share a log.
 - 🌍 **What RAM+ connects to:**
   - Roblox's own websites and APIs, for signing in, launching and account details
@@ -267,6 +267,14 @@ Quality of Life > Performance has a **Max Accounts Estimate** for your PC.
 
 Right-click the account and choose **Sign in again**. Log in there and RAM+ saves the new login for
 that same account. It keeps its group, nickname and settings.
+</details>
+
+<details>
+<summary><b>I reset Windows and RAM+ says "Key not valid for use in specified state". Are my accounts gone?</b></summary>
+
+Not if you set a backup password (Settings > Recovery) before the reset. Choose **Yes** when RAM+ offers a
+restore, pick your `.rambackup` file and type that password. Accounts locked with your own password also still
+open. Without either, the accounts have to be added again, so set a backup password now.
 </details>
 
 <details>
