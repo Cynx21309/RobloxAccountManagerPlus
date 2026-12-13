@@ -13,7 +13,7 @@
   <a href="https://github.com/Cynx21309/RobloxAccountManagerPlus/releases"><img src="https://img.shields.io/github/downloads/Cynx21309/RobloxAccountManagerPlus/total?style=for-the-badge&logo=github&label=Downloads&color=2ecc71" alt="Total downloads"></a>
 </p>
 
-[🆕 What's New](#-whats-new-in-44) • [🖼️ Screenshots](#-screenshots) • [✨ Features](#-features) • [📊 Comparison](#-ram-vs-the-original-vs-other-basic-managers) • [🚀 Getting Started](#-getting-started) • [🔒 Security](#-security-and-privacy) • [❓ FAQ](#-faq)
+[🆕 What's New](#-whats-new-in-48) • [🖼️ Screenshots](#-screenshots) • [✨ Features](#-features) • [📊 Comparison](#-ram-vs-the-original-vs-other-basic-managers) • [🚀 Getting Started](#-getting-started) • [🔒 Security](#-security-and-privacy) • [❓ FAQ](#-faq)
 
 </div>
 
@@ -23,15 +23,16 @@ The download is **public**,
 It's not open source and isn't accepting outside contributions;
 this README is here so anyone can see what the app actually does.
 
-## 🆕 What's New in 4.4
+## 🆕 What's New in 4.8
 
-- 💾 **Account backups that survive a Windows reset** — set a backup password in Settings > Recovery and RAM+ keeps 14 days of password-locked backups, with an optional copy on OneDrive or a USB stick
-- 🛟 **No more losing accounts to a Windows reset** — instead of "Key not valid for use in specified state", RAM+ explains what happened and offers to restore from your backup
-- 🪟 **See-through account list** — a 0–100 transparency slider in Edit Theme lets your background picture show through
-- 🖼️ **Smoother scrolling** — the background picture stays in place while you scroll, resize the window or the list changes
-- 🌐 **Calmer Roblox update check** — a quick internet drop is retried instead of showing an error
-- 🚀 **Startup fixes** — RAM+ tells you why it can't open (like another RAM+ running as administrator) instead of doing nothing
-- 🧹 **Tidier** — backup password boxes show dots, and new FAQ answers about your data and Windows resets
+- ⏰ **Scheduler** — a new tab in Presets that opens or closes a group (or a preset's accounts) at a set time, like "Open Farm A at 2 PM" and "Close Farm A at 1:55 PM", on the days you pick or just once
+- 🏷️ **Name labels on Roblox windows** — a small click-through label in a corner of each window with the account's name, status and group, so you can tell your accounts apart at a glance
+- 🖱️ **Auto Clicker in every account** — click the same spots in every account's Roblox window, one account at a time, whatever each window's size or place
+- 📋 **Rebuilt right-click menus** — no more flickering away or losing submenus, Copy is a submenu again, and the keyboard works
+- ⏩ **Macro upgrades** — any playback speed from 0.5x to 100x, real timing at fast speeds, Pause/Break stops recording and playback, and a warning when Anti-AFK could get in the way
+- 🧹 **Tidier** — Quality Of Life > Windows reorganized, Memory and CPU no longer cut off in compact rows, and the Auto Clicker button no longer gets stuck on "Stop"
+
+Since 4.4 RAM+ also got an **installer** (4.7), keeps your accounts in `%LocalAppData%\RAM+` so deleting the program folder doesn't delete them (4.7), a **custom Arrange hotkey** in OpenMultiBoxing+ (4.7), and a **Recovery** tab that relaunches disconnected or crashed accounts back into their game (4.6).
 
 Full details are on the [Releases page](../../releases).
 
@@ -78,6 +79,7 @@ Every window, tab, and menu in the app, grouped into nine parts:
 **Launching**
 - 🎮 Launch into a Place ID, a specific server (job ID), or a private server / share link, or drag a game link onto the window
 - 📚 **Presets** — save accounts with their games, servers, window spots and settings, then start them all again with one click (or at Windows startup)
+- ⏰ **Scheduler** — open or close a group or preset at a set time of day, on the days you pick or once; accounts it closed stay closed until it opens them again
 - 🕘 Recent games, saved game presets, **Small Server** and **Lowest Ping Server**
 - 🌐 Server browser with ping, free slots and server FPS, a **Best ping + emptiest** sort, friends' servers, private servers and every place in a game's universe
 - ⏱️ Launch delay, give-up limits, and an option to wait for CPU/RAM to settle before the next account
@@ -87,15 +89,16 @@ Every window, tab, and menu in the app, grouped into nine parts:
 **Staying online**
 - 💤 **Anti-AFK** — Jump, Walk or Zoom on a timer, across every window (minimized ones too)
 - 🎯 **Anti-AFK on chosen accounts** — pick which accounts Anti-AFK runs on (sorted by your groups); leave it empty for every account
-- 🔌 **Auto Reconnect** — clicks Roblox's Reconnect button after a disconnect (and leaves "logged in elsewhere" alone)
-- ♻️ **Auto Relaunch** in Account Control, plus **Recovery**: restart frozen clients and clients over a memory limit
+- 🔌 **Auto-rejoin** — when Roblox disconnects an account, RAM+ relaunches it into the same game and private server (and leaves "logged in elsewhere" alone)
+- ♻️ **Recovery** tab in Account Control — restart after a crash, rejoin into the game of your choice per account, Auto Relaunch, and restarting frozen clients or clients over a memory limit
 - 💾 **Account backups** — password-locked daily backups that still open after a Windows reset or on another PC, with an optional copy on OneDrive or a USB stick
 - 📈 **Anti-AFK Statistics** — total AFK time, longest session, actions, reconnects, next cycle
 - ⚡ Quick toggles for Anti-AFK, Auto Reconnect and the Auto Clicker hotkey right on the main screen
 
 **Macro & Auto Clicker**
-- 🔴 Record your mouse and keyboard on one account, then play it back on the accounts you pick, with speed, loop count and "same spot in each window"
-- 🖱️ An Auto Clicker that cycles through saved positions, with its own hotkey
+- 🔴 Record your mouse and keyboard on one account, then play it back on the accounts you pick, at any speed from 0.5x to 100x, with loop count and "same spot in each window"
+- ⏸️ **Pause/Break** stops recording and playback at any time
+- 🖱️ An Auto Clicker that cycles through saved positions, with its own hotkey, and can click the same spots in **every account's window**, one account at a time
 
 **Live View**
 - 🖥️ A live picture of every running Roblox window, with RAM, CPU and uptime on each card; drag cards to reorder
@@ -104,7 +107,7 @@ Every window, tab, and menu in the app, grouped into nine parts:
 
 **OpenMultiBoxing+**
 - 🧩 Fixed slots (up to 49) so every account's window snaps into its own spot, on any monitor you click on the map
-- 🪟 Borderless windows, an arrange hotkey (Ctrl+Shift+C), fullscreen mode, every monitor at once, under the taskbar, and a layout per virtual desktop
+- 🪟 Borderless windows, an arrange hotkey (Ctrl+Shift+C, or one you choose), fullscreen mode, every monitor at once, under the taskbar, and a layout per virtual desktop
 - 🚫 **Exclude** keeps an account out of the layout without removing it
 
 **Performance & Quality of Life**
@@ -112,7 +115,8 @@ Every window, tab, and menu in the app, grouped into nine parts:
 - 🧮 **Stagger CPU cores** (like Process Lasso), **Max Accounts Estimate**, and a system memory cleaner for the whole PC
 - 🎨 Visuals & audio — lowest render quality, no grass, plain sky, pause lighting, mute every account
 - 👻 Ghost process cleanup and auto memory trim on a timer, installer popup prevention, and cleanup of old Roblox logs, versions and crash dumps
-- 🪟 Shrink Roblox windows below their normal minimum, and show each account's name in its Roblox window title
+- 🪟 Shrink Roblox windows below their normal minimum
+- 🏷️ **Tell accounts apart** — each account's name in its Roblox window title, and an optional name label in a corner of each window (name, status dot, group colour and uptime; clicks pass through it)
 - 🎚️ **FPS Changer** — one-click caps (10 to 240, or unlimited) for everyone or only selected accounts, a **FastFlags** editor and an **Advanced** Roblox settings list, written only when you save
 - 🔄 Roblox client card — see when Roblox has an update, reinstall it, or let RAM+ update it automatically
 
@@ -134,14 +138,13 @@ Every window, tab, and menu in the app, grouped into nine parts:
 - 🎨 **Theme Editor** with 16 presets, per-element colors, a background image, **Match Colors** from that image, a see-through account list, and an RGB border
 - 🌌 An animated galaxy loading screen, and smooth window animations (lighter automatically when lots of Roblox windows are open)
 
-**Alerts & remote control**
-- 🔔 **Discord alerts** through your own webhook — launches, crashes, frozen clients, rejoins, memory restarts, failed launches, batch results, status summaries and health scans, with an optional ping
+**Remote control**
 - 🎙️ **Discord Rich Presence** while RAM+ is open
 - 📱 **Remote Dashboard** — a password-protected page you can open from your phone: live account tiles, Live View pictures, a history chart, presets, launch and close, Auto Relaunch, through an encrypted Cloudflare tunnel (no port forwarding)
 - 🔌 A local API for your own scripts, with each permission switchable in Settings
 
 **Settings & updates**
-- ⚙️ Settings split into General, Launching, Display, Discord, Recovery, Roblox & Updates, Developer and Remote Access, with a built-in FAQ
+- ⚙️ Settings split into General, Launching, Display, Recovery, Roblox & Updates, Developer and Remote Access, with a built-in FAQ
 - ⬆️ Built-in updater that asks first, before anything is downloaded
 
 ## 📊 RAM+ vs. the Original vs. Other Basic Managers
@@ -174,19 +177,21 @@ just what's different here.
 | Launch into a Place ID / server / VIP link | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 | Saved game/server presets | ![Yes][yes] | ![Yes][yes] | ![No][no] |
 | **Presets** — save accounts + games + servers + window spots, run with one click or at startup | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Scheduler** — open or close groups at a set time | ![Yes][yes] | ![No][no] | ![No][no] |
 | Server browser with player counts | ![Yes][yes] | ![Yes][yes] | ![No][no] |
 | **Lowest Ping Server** and Best ping + emptiest sort | ![Yes][yes] | ![No][no] — manual, sort the server list yourself | ![No][no] |
 | Shuffle JobId | ![Yes][yes] | ![Yes][yes] | ![No][no] |
 | **Auto-recovers Roblox's "Error Code: 403"** on launch | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Per-account window position/size restore** | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Name labels on Roblox windows** | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Built-in multiboxing grid (OpenMultiBoxing+)** | ![Yes][yes] | ![No][no] | ![No][no] — usually needs a separate third-party tool |
 | **Live View** — live picture of every running account's window | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Egg Hatch Calculator** | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Anti-AFK** (keeps a session alive while idle) | ![Yes][yes] | ![No][no] — not in their feature list | ![No][no] |
 | **Anti-AFK on chosen accounts only** (pick them by group) | ![Yes][yes] | ![No][no] | ![No][no] |
-| Reconnect/relaunch after getting kicked | ![Yes][yes] — clicks Reconnect directly, or relaunches | ![Yes][yes] — "Auto Relaunch," closes and reopens the whole client | ![No][no] |
+| Reconnect/relaunch after getting kicked | ![Yes][yes] — relaunches into the same game and server, and restarts after a crash | ![Yes][yes] — "Auto Relaunch," closes and reopens the whole client | ![No][no] |
 | **Restart frozen clients / clients over a memory limit** | ![Yes][yes] | ![No][no] | ![No][no] |
-| **Macro Playback** and **Auto Clicker** | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Macro Playback** and **Auto Clicker** (in every account at once) | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Performance profiles**, CPU limiter, core staggering and memory trimming | ![Yes][yes] | ![No][no] | ![No][no] |
 | FPS unlock | ![Yes][yes] | ![No][no] — documented, but doesn't actually work | ![No][no] |
 | **Per-account FPS cap** | ![Yes][yes] | ![No][no] — global only | ![No][no] |
@@ -197,7 +202,7 @@ just what's different here.
 | **Discover** — browse and launch games inside the app | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Outfit Dresser** — inventory, randomize, clone outfits to other accounts | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Per-account proxies** — paste a list, test it, N accounts per proxy | ![Yes][yes] | ![No][no] | ![No][no] |
-| **Discord alerts** (webhook) and **Discord Rich Presence** | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Discord Rich Presence** | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Remote Dashboard** — control RAM+ from your phone | ![Yes][yes] | ![No][no] | ![No][no] |
 | Local HTTP API | ![Yes][yes] | ![Yes][yes] | ![No][no] |
 | Theme editor | ![Yes][yes] | ![Yes][yes] | ![No][no] |
@@ -208,7 +213,7 @@ just what's different here.
 
 ## 🚀 Getting Started
 
-1️⃣ Download the latest `.zip` from the [Releases page](https://github.com/Cynx21309/RobloxAccountManagerPlus/releases) and extract it.
+1️⃣ Download `Roblox-Account-Manager-Plus-Setup.exe` from the [Releases page](https://github.com/Cynx21309/RobloxAccountManagerPlus/releases) and run it. It installs for your Windows user with no admin prompt. Prefer no installer? Download the `.zip` instead and extract it.
 2️⃣ Run it and choose how your saved accounts are locked: a password, or this Windows account only.
 3️⃣ Press **Add Account**.
 
@@ -231,6 +236,7 @@ private server link to join a specific server, or save it all as a **Preset** to
 Session cookies are the keys to your accounts, so RAM+ treats them that way.
 
 - 🔐 **Encrypted at rest** — locked with your own password, or with Windows so only your Windows account can open them.
+- 📁 **Kept apart from the program** in `%LocalAppData%\RAM+`, so deleting, moving or re-downloading RAM+ doesn't delete your accounts. A copy with an empty `portable.txt` next to its exe keeps everything in its own `Data` folder instead.
 - 💾 **Backups locked with a password of yours** — they open after a Windows reset or on another PC, but only with that password.
 - 🧾 **Copy Report** in Diagnostics > Logs removes cookies, passwords and usernames before you share a log.
 - 🌍 **What RAM+ connects to:**
@@ -238,7 +244,7 @@ Session cookies are the keys to your accounts, so RAM+ treats them that way.
   - GitHub, to check for and download RAM+ updates
   - Google's Chromium download page, once, to get the login browser
   - A small counter that shows how many copies of RAM+ are open (a random ID only, no account data)
-  - Discord, only if you set up a webhook or turn on Rich Presence
+  - Discord, only if you turn on Rich Presence
   - Cloudflare, only if you turn on the Remote Dashboard
   - Your proxies, only if you add some
 
@@ -278,6 +284,14 @@ open. Without either, the accounts have to be added again, so set a backup passw
 </details>
 
 <details>
+<summary><b>If I delete or re-download RAM+, are my accounts gone?</b></summary>
+
+No. Since 4.7 your accounts, settings and backups live in `%LocalAppData%\RAM+`, apart from the program. The
+first time you open 4.7 or newer, RAM+ moves them there by itself. Uninstalling asks whether to delete them too,
+and No is the default.
+</details>
+
+<details>
 <summary><b>Windows Defender flagged or deleted RAM+. Is it safe?</b></summary>
 
 Defender sometimes flags tools that launch and manage other programs. Settings > General
@@ -293,7 +307,7 @@ No. The download is public and free.
 <details>
 <summary><b>Is there an auto-updater?</b></summary>
 
-Yes — RAM+ checks for a new version when it starts and asks Yes/No before downloading and installing it.
+Yes — RAM+ checks for a new version when it starts and asks Yes/No before downloading and installing it. This works the same whether you used the installer or the zip.
 Nothing updates without your say-so.
 </details>
 
