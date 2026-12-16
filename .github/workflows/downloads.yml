@@ -1,0 +1,37 @@
+name: Download counter
+
+# The README badge reads badge.json from the "stats" branch. See .github/scripts/downloads.mjs.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  repository_dispatch: # sent by the release build just before it deletes the older releases
+    types: [count-downloads]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: downloads
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: stats
+          path: stats
+      - run: node .github/scripts/downloads.mjs stats
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save when it changed
+        working-directory: stats
+        run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Update download count"
+          git push origin HEAD:stats
