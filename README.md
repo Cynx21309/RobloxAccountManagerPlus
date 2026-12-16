@@ -13,7 +13,7 @@
   <a href="https://github.com/Cynx21309/RobloxAccountManagerPlus/releases"><img src="https://img.shields.io/github/downloads/Cynx21309/RobloxAccountManagerPlus/total?style=for-the-badge&logo=github&label=Downloads&color=2ecc71" alt="Total downloads"></a>
 </p>
 
-[🆕 What's New](#-whats-new-in-49) • [🖼️ Screenshots](#-screenshots) • [✨ Features](#-features) • [📊 Comparison](#-ram-vs-the-original-vs-other-basic-managers) • [🚀 Getting Started](#-getting-started) • [🔒 Security](#-security-and-privacy) • [❓ FAQ](#-faq)
+[🖼️ Screenshots](#-screenshots) • [✨ Features](#-features) • [📊 Comparison](#-ram-vs-the-original-vs-other-basic-managers) • [🚀 Getting Started](#-getting-started) • [🔒 Security](#-security-and-privacy) • [❓ FAQ](#-faq)
 
 </div>
 
@@ -22,19 +22,6 @@
 The download is **public**,
 It's not open source and isn't accepting outside contributions;
 this README is here so anyone can see what the app actually does.
-
-## 🆕 What's New in 4.9
-
-- 🔔 **Discord alerts are back** — paste a webhook in Settings > Discord and pick which events you want to hear about
-- 🤖 **Your own Discord bot** — control RAM+ from your phone with `/launch`, `/preset`, `/follow`, `/screenshot`, `/close` and `/status`. Only the Discord user ID you enter can use it, and it suggests your account, group and preset names while you type
-- 📥 **Close to the system tray** — closing the main window hides it next to the clock while RAM+ keeps running, and OpenMultiBoxing+, Live View and your other RAM+ windows stay open
-- 🥚 **Hatch timer** in the Egg Hatch Calculator — for games that don't show eggs per minute: tap along with your hatches, even while you're in Roblox, and RAM+ works it out
-- 👥 **Follow with several accounts** — select as many as you want and they all follow the player, one after another
-- 🧹 **Fixes** — the Follow button doing nothing, the Remote Dashboard link not loading on some PCs, and Add Account failing when the login browser closes right after opening
-
-Since 4.4 RAM+ also got a **Scheduler**, **name labels** on Roblox windows, the **Auto Clicker in every account** and rebuilt right-click menus (4.8), an **installer** (4.7), keeps your accounts in `%LocalAppData%\RAM+` so deleting the program folder doesn't delete them (4.7), a **custom Arrange hotkey** in OpenMultiBoxing+ (4.7), and a **Recovery** tab that relaunches disconnected or crashed accounts back into their game (4.6).
-
-Full details are on the [Releases page](../../releases).
 
 ## 🖼️ Screenshots
 
