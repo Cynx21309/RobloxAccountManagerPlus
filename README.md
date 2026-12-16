@@ -13,7 +13,7 @@
   <a href="https://github.com/Cynx21309/RobloxAccountManagerPlus/releases"><img src="https://img.shields.io/github/downloads/Cynx21309/RobloxAccountManagerPlus/total?style=for-the-badge&logo=github&label=Downloads&color=2ecc71" alt="Total downloads"></a>
 </p>
 
-[🆕 What's New](#-whats-new-in-48) • [🖼️ Screenshots](#-screenshots) • [✨ Features](#-features) • [📊 Comparison](#-ram-vs-the-original-vs-other-basic-managers) • [🚀 Getting Started](#-getting-started) • [🔒 Security](#-security-and-privacy) • [❓ FAQ](#-faq)
+[🆕 What's New](#-whats-new-in-49) • [🖼️ Screenshots](#-screenshots) • [✨ Features](#-features) • [📊 Comparison](#-ram-vs-the-original-vs-other-basic-managers) • [🚀 Getting Started](#-getting-started) • [🔒 Security](#-security-and-privacy) • [❓ FAQ](#-faq)
 
 </div>
 
@@ -23,16 +23,16 @@ The download is **public**,
 It's not open source and isn't accepting outside contributions;
 this README is here so anyone can see what the app actually does.
 
-## 🆕 What's New in 4.8
+## 🆕 What's New in 4.9
 
-- ⏰ **Scheduler** — a new tab in Presets that opens or closes a group (or a preset's accounts) at a set time, like "Open Farm A at 2 PM" and "Close Farm A at 1:55 PM", on the days you pick or just once
-- 🏷️ **Name labels on Roblox windows** — a small click-through label in a corner of each window with the account's name, status and group, so you can tell your accounts apart at a glance
-- 🖱️ **Auto Clicker in every account** — click the same spots in every account's Roblox window, one account at a time, whatever each window's size or place
-- 📋 **Rebuilt right-click menus** — no more flickering away or losing submenus, Copy is a submenu again, and the keyboard works
-- ⏩ **Macro upgrades** — any playback speed from 0.5x to 100x, real timing at fast speeds, Pause/Break stops recording and playback, and a warning when Anti-AFK could get in the way
-- 🧹 **Tidier** — Quality Of Life > Windows reorganized, Memory and CPU no longer cut off in compact rows, and the Auto Clicker button no longer gets stuck on "Stop"
+- 🔔 **Discord alerts are back** — paste a webhook in Settings > Discord and pick which events you want to hear about
+- 🤖 **Your own Discord bot** — control RAM+ from your phone with `/launch`, `/preset`, `/follow`, `/screenshot`, `/close` and `/status`. Only the Discord user ID you enter can use it, and it suggests your account, group and preset names while you type
+- 📥 **Close to the system tray** — closing the main window hides it next to the clock while RAM+ keeps running, and OpenMultiBoxing+, Live View and your other RAM+ windows stay open
+- 🥚 **Hatch timer** in the Egg Hatch Calculator — for games that don't show eggs per minute: tap along with your hatches, even while you're in Roblox, and RAM+ works it out
+- 👥 **Follow with several accounts** — select as many as you want and they all follow the player, one after another
+- 🧹 **Fixes** — the Follow button doing nothing, the Remote Dashboard link not loading on some PCs, and Add Account failing when the login browser closes right after opening
 
-Since 4.4 RAM+ also got an **installer** (4.7), keeps your accounts in `%LocalAppData%\RAM+` so deleting the program folder doesn't delete them (4.7), a **custom Arrange hotkey** in OpenMultiBoxing+ (4.7), and a **Recovery** tab that relaunches disconnected or crashed accounts back into their game (4.6).
+Since 4.4 RAM+ also got a **Scheduler**, **name labels** on Roblox windows, the **Auto Clicker in every account** and rebuilt right-click menus (4.8), an **installer** (4.7), keeps your accounts in `%LocalAppData%\RAM+` so deleting the program folder doesn't delete them (4.7), a **custom Arrange hotkey** in OpenMultiBoxing+ (4.7), and a **Recovery** tab that relaunches disconnected or crashed accounts back into their game (4.6).
 
 Full details are on the [Releases page](../../releases).
 
@@ -84,6 +84,7 @@ Every window, tab, and menu in the app, grouped into nine parts:
 - 🌐 Server browser with ping, free slots and server FPS, a **Best ping + emptiest** sort, friends' servers, private servers and every place in a game's universe
 - ⏱️ Launch delay, give-up limits, and an option to wait for CPU/RAM to settle before the next account
 - 🔁 Fixes Roblox's **"Error Code: 403"** on launch by itself, retries when Roblox doesn't answer, and closes leftover hidden Roblox or old RAM+ copies that make launches crash
+- 👥 **Follow** a player into their game with one account or every account you selected
 - 🪟 **Restore Window Position** — each account's window comes back where it was
 
 **Staying online**
@@ -103,7 +104,7 @@ Every window, tab, and menu in the app, grouped into nine parts:
 **Live View**
 - 🖥️ A live picture of every running Roblox window, with RAM, CPU and uptime on each card; drag cards to reorder
 - 🧹 Arrange Windows, Minimize All, Bring Roblox to Front, and Streamer mode
-- 🥚 **Egg Hatch Calculator** — eggs per minute, hour and day across your accounts, totals up to 7 days, and an egg goal timer
+- 🥚 **Egg Hatch Calculator** — eggs per minute, hour and day across your accounts, totals up to 7 days, an egg goal timer, and a **hatch timer** that works out your eggs per minute from taps, also while you're in Roblox
 
 **OpenMultiBoxing+**
 - 🧩 Fixed slots (up to 49) so every account's window snaps into its own spot, on any monitor you click on the map
@@ -139,12 +140,15 @@ Every window, tab, and menu in the app, grouped into nine parts:
 - 🌌 An animated galaxy loading screen, and smooth window animations (lighter automatically when lots of Roblox windows are open)
 
 **Remote control**
+- 🤖 **Discord bot** (your own) — launch or follow with an account or a whole group, run a preset, close an account, see what's running, and get a picture of any account's Roblox window that only you can see
+- 🔔 **Discord alerts** — launches, crashes, disconnects, relaunches, status summaries and more, sent to your webhook; with your own bot, disconnect alerts also get Relaunch and Ignore buttons
 - 🎙️ **Discord Rich Presence** while RAM+ is open
 - 📱 **Remote Dashboard** — a password-protected page you can open from your phone: live account tiles, Live View pictures, a history chart, presets, launch and close, Auto Relaunch, through an encrypted Cloudflare tunnel (no port forwarding)
 - 🔌 A local API for your own scripts, with each permission switchable in Settings
 
 **Settings & updates**
-- ⚙️ Settings split into General, Launching, Display, Recovery, Roblox & Updates, Developer and Remote Access, with a built-in FAQ
+- 📥 **Close to the system tray** — RAM+ keeps running when you close the main window, or turn it off so the X exits
+- ⚙️ Settings split into General, Launching, Display, Discord, Recovery, Roblox & Updates, Developer and Remote Access, with a built-in FAQ
 - ⬆️ Built-in updater that asks first, before anything is downloaded
 
 ## 📊 RAM+ vs. the Original vs. Other Basic Managers
@@ -202,6 +206,7 @@ just what's different here.
 | **Discover** — browse and launch games inside the app | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Outfit Dresser** — inventory, randomize, clone outfits to other accounts | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Per-account proxies** — paste a list, test it, N accounts per proxy | ![Yes][yes] | ![No][no] | ![No][no] |
+| **Discord alerts and your own Discord bot** | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Discord Rich Presence** | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Remote Dashboard** — control RAM+ from your phone | ![Yes][yes] | ![No][no] | ![No][no] |
 | Local HTTP API | ![Yes][yes] | ![Yes][yes] | ![No][no] |
@@ -244,7 +249,7 @@ Session cookies are the keys to your accounts, so RAM+ treats them that way.
   - GitHub, to check for and download RAM+ updates
   - Google's Chromium download page, once, to get the login browser
   - A small counter that shows how many copies of RAM+ are open (a random ID only, no account data)
-  - Discord, only if you turn on Rich Presence
+  - Discord, only if you turn on Rich Presence, alerts or your own bot (a window picture is only sent when you ask for one with `/screenshot`)
   - Cloudflare, only if you turn on the Remote Dashboard
   - Your proxies, only if you add some
 
@@ -302,6 +307,13 @@ can add just the RAM+ folder to Defender's exclusions. Windows asks for permissi
 <summary><b>Do I need a key?</b></summary>
 
 No. The download is public and free.
+</details>
+
+<details>
+<summary><b>I closed RAM+ but it's still running. How do I exit?</b></summary>
+
+Since 4.9 the X hides RAM+ to the system tray, next to the clock. Right-click its icon there and choose **Exit RAM+**.
+To make the X exit like before, turn off **Close to the system tray** in Settings > General.
 </details>
 
 <details>
