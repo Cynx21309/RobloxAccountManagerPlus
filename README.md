@@ -56,7 +56,8 @@ Every window, tab, and menu in the app, grouped into nine parts:
 - 🖱️ Right-click actions work on every selected account in every group: Copy (cookie, username, password, user:pass, profile, user ID), Pin to top, Nickname, Kill Instance, Remove and more
 - 👑 **Main accounts** — a gold crown and MAIN badge, kept at full speed by the performance features, and bulk actions ask before touching them
 - 🏷️ **Nicknames** and **Hide Usernames** (shows Alt 1, Alt 2... for streaming)
-- 🔑 **Sign in again** — changed the password or got signed out? Right-click the account, log in, and RAM+ saves the new login for that same account (it keeps its group, nickname and settings)
+- 🔑 **Refresh a login** — changed the password or got signed out? Sign in through **Add Account** again and RAM+ saves the new login for that same account (it keeps its group, nickname and settings)
+- 🚚 **Migrate from the original RAM** — bring over your accounts, Account Control list, recent games and favorites; your old copy isn't changed
 - ℹ️ **Account Info** — Robux, friends, followers, following, join date, account age, email and 2-step status
 - 🤝 **Make friends** — friends 2 to 20 selected accounts with each other in one go
 - 🖥️ **Virtual desktops** — each account can open on its own Windows virtual desktop
@@ -75,10 +76,11 @@ Every window, tab, and menu in the app, grouped into nine parts:
 - 🪟 **Restore Window Position** — each account's window comes back where it was
 
 **Staying online**
-- 💤 **Anti-AFK** — Jump, Walk or Zoom on a timer, across every window (minimized ones too)
+- 💤 **Anti-AFK** — Jump, Walk, Zoom or Click a spot you pick, on a timer, across every window (minimized ones too)
 - 🎯 **Anti-AFK on chosen accounts** — pick which accounts Anti-AFK runs on (sorted by your groups); leave it empty for every account
 - 🔌 **Auto-rejoin** — when Roblox disconnects an account, RAM+ relaunches it into the same game and private server (and leaves "logged in elsewhere" alone)
-- ♻️ **Recovery** tab in Account Control — restart after a crash, rejoin into the game of your choice per account, Auto Relaunch, and restarting frozen clients or clients over a memory limit
+- ♻️ **Recovery** tab in Account Control — restart after a crash, rejoin into the game of your choice per account, and Auto Relaunch
+- 🔐 **Locked account detection** — spots when Roblox is refusing an account's sign-in, gives you a button to do Roblox's check in a browser, and pauses Auto Relaunch for that account
 - 💾 **Account backups** — password-locked daily backups that still open after a Windows reset or on another PC, with an optional copy on OneDrive or a USB stick
 - 📈 **Anti-AFK Statistics** — total AFK time, longest session, actions, reconnects, next cycle
 - ⚡ Quick toggles for Anti-AFK, Auto Reconnect and the Auto Clicker hotkey right on the main screen
@@ -135,7 +137,7 @@ Every window, tab, and menu in the app, grouped into nine parts:
 
 **Settings & updates**
 - 📥 **Close to the system tray** — RAM+ keeps running when you close the main window, or turn it off so the X exits
-- ⚙️ Settings split into General, Launching, Display, Discord, Recovery, Roblox & Updates, Developer and Remote Access, with a built-in FAQ
+- ⚙️ Settings split into General, Launching, Display, Discord, Recovery, Roblox & Updates, Developer and Remote Access
 - ⬆️ Built-in updater that asks first, before anything is downloaded
 
 ## 📊 RAM+ vs. the Original vs. Other Basic Managers
@@ -163,7 +165,6 @@ just what's different here.
 | **Live Memory/CPU/uptime per account** and an online dot | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Ctrl+K search**, Shift+click ranges and drag-select across groups | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Main accounts**, Pin to top, nicknames and Hide Usernames | ![Yes][yes] | ![No][no] | ![No][no] |
-| **Sign in again** — refresh a signed-out account's login in place | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Account Info panel** — Robux, friends, join date, email/2FA in one view | ![Yes][yes] | ![No][no] | ![No][no] |
 | Launch into a Place ID / server / VIP link | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 | Saved game/server presets | ![Yes][yes] | ![Yes][yes] | ![No][no] |
@@ -181,7 +182,6 @@ just what's different here.
 | **Anti-AFK** (keeps a session alive while idle) | ![Yes][yes] | ![No][no] — not in their feature list | ![No][no] |
 | **Anti-AFK on chosen accounts only** (pick them by group) | ![Yes][yes] | ![No][no] | ![No][no] |
 | Reconnect/relaunch after getting kicked | ![Yes][yes] — relaunches into the same game and server, and restarts after a crash | ![Yes][yes] — "Auto Relaunch," closes and reopens the whole client | ![No][no] |
-| **Restart frozen clients / clients over a memory limit** | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Macro Playback** and **Auto Clicker** (in every account at once) | ![Yes][yes] | ![No][no] | ![No][no] |
 | **Performance profiles**, CPU limiter, core staggering and memory trimming | ![Yes][yes] | ![No][no] | ![No][no] |
 | FPS unlock | ![Yes][yes] | ![No][no] — documented, but doesn't actually work | ![No][no] |
@@ -216,7 +216,8 @@ just what's different here.
   The first time, RAM+ downloads that browser (about 370 MB) and shows the progress.
 - 🔹 **Bulk Import (User:Pass)** fills in the login page for each account, one per line.
 - 🔹 **Import .ROBLOSECURITY Cookie** takes cookies you already have, one per line.
-- 🔹 **Sign in again** (right-click an account) logs a signed-out account back in and keeps it where it is.
+- 🔹 **Already in your list but signed out?** Add it again the same way. RAM+ refreshes its login and keeps it where it is.
+- 🔹 **Coming from the original RAM?** Settings > Recovery > **Migrate** brings your accounts over.
 
 ### Launching
 
@@ -263,7 +264,7 @@ Quality of Life > Performance has a **Max Accounts Estimate** for your PC.
 <details>
 <summary><b>I changed my password and now an account doesn't work. What do I do?</b></summary>
 
-Right-click the account and choose **Sign in again**. Log in there and RAM+ saves the new login for
+Press **Add Account** and sign in to that account again. RAM+ saves the new login for
 that same account. It keeps its group, nickname and settings.
 </details>
 
