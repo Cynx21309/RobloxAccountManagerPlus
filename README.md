@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/.NET%20Framework-4.7.2-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Framework 4.7.2">
   <img src="https://img.shields.io/badge/Status-Active-2ecc71?style=for-the-badge" alt="Active">
   <img src="https://img.shields.io/badge/Access-Public-3498db?style=for-the-badge" alt="Public download">
-  <a href="https://github.com/Cynx21309/RobloxAccountManagerPlus/releases"><img src="https://img.shields.io/badge/Downloads-120-2ecc71?style=for-the-badge&logo=github" alt="Total downloads"></a>
+  <a href="https://github.com/Cynx21309/RobloxAccountManagerPlus/releases"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FCynx21309%2FRobloxAccountManagerPlus%2Fstats%2Fbadge.json&style=for-the-badge&cacheSeconds=1800" alt="Total downloads"></a>
 </p>
 
 [🖼️ Screenshots](#-screenshots) • [✨ Features](#-features) • [📊 Comparison](#-ram-vs-the-original-vs-other-basic-managers) • [🚀 Getting Started](#-getting-started) • [🔒 Security](#-security-and-privacy) • [❓ FAQ](#-faq)
@@ -117,7 +117,7 @@ Every window, tab, and menu in the app, grouped into nine parts:
 **Diagnostics**
 - 🩺 **Account Health** — finds banned, warned, locked and signed-out accounts, with ban reasons, a ban countdown, Fix All, Verify Emails and scheduled scans
 - 💥 **Crash Reasons** in plain English, a **Roblox Status** page, and a **Logs** viewer whose Copy Report removes cookies, passwords and names
-- 🛠️ **Repair** — re-download or clean the login browser, clear Roblox's cache, delete old Live View data, and clean up Roblox screenshots
+- 🛠️ **Repair** — clean the login browser cache, clear Roblox's cache, and clean up Roblox screenshots
 
 **Discover & Utilities**
 - 🧭 **Discover** — browse and search Roblox games by category or genre, keep favorites and recently played, and press Play to launch the selected account

@@ -1,0 +1,48 @@
+# Keeps the README's Downloads badge counting. See .github/scripts/downloads.mjs.
+name: Download counter
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: download-counter
+  cancel-in-progress: false
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: main
+
+      - name: Get the stats branch
+        run: |
+          if git ls-remote --exit-code --heads "https://github.com/${{ github.repository }}.git" stats >/dev/null; then
+            git clone --quiet --depth 1 --branch stats "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" stats
+          else
+            mkdir stats && cd stats && git init --quiet -b stats && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          fi
+
+      - name: Count
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: node main/.github/scripts/downloads.mjs stats/state.json stats/badge.json
+
+      - name: Save
+        working-directory: stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json badge.json
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit --quiet -m "Download count"
+          git push --quiet origin stats
