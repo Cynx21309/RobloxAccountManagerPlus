@@ -1,0 +1,50 @@
+# Keeps the README's Downloads badge counting. GitHub only counts downloads of releases that still exist, and each new
+# RAM+ release replaces the older one, so this remembers every release file's highest download count (state.json on
+# the "stats" branch, starting from 150) and writes the badge's number (badge.json) next to it.
+name: Download counter
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  release:
+    types: [published]
+  push:
+    branches: [main]
+    paths: [".github/workflows/download-counter.yml", ".github/scripts/downloads.mjs"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: download-counter
+  cancel-in-progress: false
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: main
+
+      - uses: actions/checkout@v4
+        with:
+          ref: stats
+          path: stats
+
+      - name: Count
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: node main/.github/scripts/downloads.mjs stats/state.json stats/badge.json
+
+      - name: Save
+        working-directory: stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json badge.json
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit --quiet -m "Download count"
+          git push --quiet origin HEAD:stats
