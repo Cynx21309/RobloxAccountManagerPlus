@@ -25,26 +25,34 @@ this README is here so anyone can see what the app actually does.
 
 ## 🖼️ Screenshots
 
-Real screenshots of the app, grouped into nine parts. Click any picture to zoom in. The Remote Dashboard picture uses sample accounts.
+Real screenshots of the app, in the same order as RAM+'s sidebar. Click any picture to zoom in. The Remote Dashboard picture uses sample accounts.
 
 <div align="center">
-<a href="docs/screenshots/collage-part1-accounts.png"><img src="docs/screenshots/collage-part1-accounts.png" alt="RAM+ screenshots: Accounts & Launching (main window, right-click menu, Account Info, Account Utilities, Private servers, Recent Games, Quick Log In)" width="100%"></a>
+<a href="docs/screenshots/collage-01-accounts.png"><img src="docs/screenshots/collage-01-accounts.png" alt="RAM+ screenshots: Accounts (main window, Account Utilities, Account Info, menus, cookie import, Quick Log In, private servers, password generator)" width="100%"></a>
 <br><br>
-<a href="docs/screenshots/collage-part2-automation.png"><img src="docs/screenshots/collage-part2-automation.png" alt="RAM+ screenshots: Automation (Macro, Auto Clicker, Anti-AFK, Account Control, Recovery)" width="100%"></a>
+<a href="docs/screenshots/collage-02-quality-of-life-anti-afk.png"><img src="docs/screenshots/collage-02-quality-of-life-anti-afk.png" alt="RAM+ screenshots: Quality Of Life, Anti-AFK and Anti-AFK Statistics" width="100%"></a>
 <br><br>
-<a href="docs/screenshots/collage-part3-omb-theming.png"><img src="docs/screenshots/collage-part3-omb-theming.png" alt="RAM+ screenshots: OpenMultiBoxing+, Presets, Scheduler & Proxies" width="100%"></a>
+<a href="docs/screenshots/collage-03-account-control.png"><img src="docs/screenshots/collage-03-account-control.png" alt="RAM+ screenshots: Account Control (Control Panel, Recovery, Proxies)" width="100%"></a>
 <br><br>
-<a href="docs/screenshots/collage-part4-qol-fps-outfits.png"><img src="docs/screenshots/collage-part4-qol-fps-outfits.png" alt="RAM+ screenshots: Quality of Life & Diagnostics" width="100%"></a>
+<a href="docs/screenshots/collage-04-omb-macro.png"><img src="docs/screenshots/collage-04-omb-macro.png" alt="RAM+ screenshots: OpenMultiBoxing+, Macro and Auto Clicker" width="100%"></a>
 <br><br>
-<a href="docs/screenshots/collage-part7-settings.png"><img src="docs/screenshots/collage-part7-settings.png" alt="RAM+ screenshots: Settings (every tab)" width="100%"></a>
+<a href="docs/screenshots/collage-05-live-view.png"><img src="docs/screenshots/collage-05-live-view.png" alt="RAM+ screenshots: Live View, accounts running and Egg Hatch Calculator" width="100%"></a>
 <br><br>
-<a href="docs/screenshots/collage-part8-discover-utilities.png"><img src="docs/screenshots/collage-part8-discover-utilities.png" alt="RAM+ screenshots: Discover, Utilities (Servers, Universe, Outfit Dresser) & Theme Editor" width="100%"></a>
+<a href="docs/screenshots/collage-06-presets.png"><img src="docs/screenshots/collage-06-presets.png" alt="RAM+ screenshots: Presets and Scheduler" width="100%"></a>
 <br><br>
-<a href="docs/screenshots/collage-part9-fps-notes.png"><img src="docs/screenshots/collage-part9-fps-notes.png" alt="RAM+ screenshots: FPS Changer (FPS, FastFlags, Advanced) & Notes" width="100%"></a>
+<a href="docs/screenshots/collage-07-discover.png"><img src="docs/screenshots/collage-07-discover.png" alt="RAM+ screenshots: Discover and game details" width="100%"></a>
 <br><br>
-<a href="docs/screenshots/collage-part5-remote-dashboard.png"><img src="docs/screenshots/collage-part5-remote-dashboard.png" alt="RAM+ screenshots: Remote Dashboard on a PC and a phone, with sample accounts" width="100%"></a>
+<a href="docs/screenshots/collage-08-notes-theme-donate.png"><img src="docs/screenshots/collage-08-notes-theme-donate.png" alt="RAM+ screenshots: Notes, Theme Editor and Donate" width="100%"></a>
 <br><br>
-<a href="docs/screenshots/collage-part6-live-view.png"><img src="docs/screenshots/collage-part6-live-view.png" alt="RAM+ screenshots: Live View, Egg Hatch Calculator and accounts running" width="100%"></a>
+<a href="docs/screenshots/collage-09-diagnostics.png"><img src="docs/screenshots/collage-09-diagnostics.png" alt="RAM+ screenshots: Diagnostics (every tab)" width="100%"></a>
+<br><br>
+<a href="docs/screenshots/collage-10-settings.png"><img src="docs/screenshots/collage-10-settings.png" alt="RAM+ screenshots: Settings (every page) and account encryption" width="100%"></a>
+<br><br>
+<a href="docs/screenshots/collage-11-utilities.png"><img src="docs/screenshots/collage-11-utilities.png" alt="RAM+ screenshots: Utilities (Servers, Outfit Dresser, Universe)" width="100%"></a>
+<br><br>
+<a href="docs/screenshots/collage-12-fps-changer.png"><img src="docs/screenshots/collage-12-fps-changer.png" alt="RAM+ screenshots: FPS Changer (FPS, FastFlags, Advanced)" width="100%"></a>
+<br><br>
+<a href="docs/screenshots/collage-13-remote-dashboard.png"><img src="docs/screenshots/collage-13-remote-dashboard.png" alt="RAM+ screenshots: Remote Dashboard on a PC and a phone, with sample accounts" width="100%"></a>
 </div>
 
 ## ✨ Features
