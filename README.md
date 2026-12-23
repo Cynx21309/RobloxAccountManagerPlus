@@ -28,11 +28,11 @@ this README is here so anyone can see what the app actually does.
 Every window, tab, and menu in the app, grouped into nine parts:
 
 <div align="center">
-<img src="docs/screenshots/collage-part1-accounts.png" alt="RAM+ screenshots: Accounts & Launching (main window, right-click menu, Account Info, Account Utilities, Private servers, Recent Games)" width="100%">
+<img src="docs/screenshots/collage-part1-accounts.png" alt="RAM+ screenshots: Accounts & Launching (main window, right-click menu, Account Info, Account Utilities, Private servers, Recent Games, Quick Log In)" width="100%">
 <br><br>
-<img src="docs/screenshots/collage-part2-automation.png" alt="RAM+ screenshots: Automation (Anti-AFK, Macro, Auto Clicker)" width="100%">
+<img src="docs/screenshots/collage-part2-automation.png" alt="RAM+ screenshots: Automation (Macro, Auto Clicker, Anti-AFK, Account Control, Recovery)" width="100%">
 <br><br>
-<img src="docs/screenshots/collage-part3-omb-theming.png" alt="RAM+ screenshots: OpenMultiBoxing+, Presets & Proxies" width="100%">
+<img src="docs/screenshots/collage-part3-omb-theming.png" alt="RAM+ screenshots: OpenMultiBoxing+, Presets, Scheduler & Proxies" width="100%">
 <br><br>
 <img src="docs/screenshots/collage-part4-qol-fps-outfits.png" alt="RAM+ screenshots: Quality of Life & Diagnostics" width="100%">
 <br><br>
@@ -40,11 +40,11 @@ Every window, tab, and menu in the app, grouped into nine parts:
 <br><br>
 <img src="docs/screenshots/collage-part8-discover-utilities.png" alt="RAM+ screenshots: Discover, Utilities (Servers, Universe, Outfit Dresser) & Theme Editor" width="100%">
 <br><br>
-<img src="docs/screenshots/collage-part9-fps-notes.png" alt="RAM+ screenshots: FPS Changer (FPS, FastFlags, Advanced), Notes & Donate" width="100%">
+<img src="docs/screenshots/collage-part9-fps-notes.png" alt="RAM+ screenshots: FPS Changer (FPS, FastFlags, Advanced), Notes, account protection, updates & Donate" width="100%">
 <br><br>
-<img src="docs/screenshots/collage-part5-remote-dashboard.png" alt="RAM+ screenshots: Remote Dashboard" width="100%">
+<img src="docs/screenshots/collage-part5-remote-dashboard.png" alt="RAM+ screenshots: Remote Dashboard on a PC and a phone" width="100%">
 <br><br>
-<img src="docs/screenshots/collage-part6-live-view.png" alt="RAM+ screenshots: Live View (workspace on top, Egg Hatch Calculator below)" width="100%">
+<img src="docs/screenshots/collage-part6-live-view.png" alt="RAM+ screenshots: Live View (workspace and Egg Hatch Calculator)" width="100%">
 </div>
 
 ## ✨ Features
